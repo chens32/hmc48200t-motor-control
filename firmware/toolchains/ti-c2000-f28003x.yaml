@@ -1,0 +1,71 @@
+id: ti-c2000-f28003x
+status: pre_silicon_compile_only
+target_family: ti-c2000/f28003x
+target_device: TMS320F280039C
+target_package: 100PZ
+
+sysconfig_selector:
+  device: F28003x
+  package: 100PZ
+  part: F28003x_100PZ
+  rationale: generic selector used by the C2000Ware TMS320F280039C empty_sysconfig_100pz project
+
+target_config:
+  relative_path: device_support/f28003x/common/targetConfigs/TMS320F280039C.ccxml
+  purpose: local C2000Ware target-device evidence only; no probe session is created
+
+platform_baseline:
+  status: discovered_local
+  purpose: project_owned_platform_build
+  ide:
+    name: Code Composer Studio
+    version: 21.0.0
+  compiler:
+    name: TI C2000 C/C++ Compiler
+    version: 25.11.1.LTS
+  c2000ware:
+    version: 26.01.00.00
+  code_generation:
+    name: SysConfig
+    version: 1.28.0
+  programming:
+    status: pending_probe_selection
+    version: not_recorded
+  host_test:
+    cmake_version: 4.3.3
+    host_generator: Visual Studio 2022
+    host_compiler: MSVC 19.44.35227.0
+
+umcl_reference:
+  status: external_reference_only
+  motorcontrol_sdk:
+    version: 5.04.00.00
+  bundled_c2000ware:
+    version: 5.04.00.00
+  reference_project:
+    logical_path: solutions/universal_motorcontrol_lab/f28003x
+    device: TMS320F280039C
+    compiler_version_requested: 22.6.0.LTS
+    compiler_availability: not_installed
+  import_policy:
+    source_copy: prohibited
+    generated_configuration_copy: prohibited
+    board_mapping_copy: prohibited
+    compiled_library_link: prohibited
+
+usage:
+  sdk_location_source: local environment or CMake cache variable
+  generated_configuration: build_directory_only
+  target_build: ram_flash_compile_only_verified
+  host_tests: available
+  profile_selection: one_profile_per_target_build
+  cross_profile_mixing: prohibited
+
+known_limits:
+  - Local discovery does not establish a release-qualified toolchain.
+  - The generated SysConfig metadata uses the generic F28003x 100PZ selector and currently reports F280037C. The selector matches the C2000Ware TMS320F280039C empty_sysconfig_100pz project, but generated output is not linked into the target image and must not be used for hardware configuration without a separate review.
+  - The platform baseline has not been validated against MotorControl SDK 5.04.
+  - The UMCL reference project requests C2000 CGT 22.6.0.LTS, which is not installed locally.
+  - Do not mix C2000Ware 26.01.00.00 with the UMCL 5.04.00.00 reference profile in one target build.
+  - A debug probe and flashing workflow must be selected before target bring-up.
+  - Local installation paths are intentionally not stored in this repository.

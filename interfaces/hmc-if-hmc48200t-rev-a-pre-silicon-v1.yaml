@@ -1,0 +1,140 @@
+id: hmc-if-hmc48200t-rev-a-pre-silicon-v1
+type: integrated_drive_pre_silicon_io
+version: 1
+status: draft_unverified
+
+scope:
+  module_id: hmc-drive-hmc48200t-rev-a
+  hardware_rev: A
+  canonical_source: jlc-eda-main
+  source_review: main_mcp_audit_2026-07-16
+  configuration_permission: false
+
+connector:
+  family: unresolved
+  positions: unresolved
+  keying: unresolved
+  physical_pinout_status: blocked
+
+connector_evidence:
+  - id: jtag_p301
+    designator: P301
+    evidence_status: blocked
+    canonical_main_endpoint_status: not_recorded_in_2026-07-16_audit
+    odb_crosscheck: "2026-07-15 ODB++: 14-pad IDC footprint; JTAG_TMS/TDI/TDO/TCK on P301 pads 1/3/7/11"
+    unresolved: [orientation, reference_voltage, reset_or_rtck_nets, voltage_domain, probe_compatibility]
+  - id: external_connector_set
+    evidence_status: blocked
+    canonical_main_endpoint_status: connector_inventory_not_recorded_in_2026-07-16_audit
+    unresolved: [family, positions, keying, mating_parts, pinout, voltage_levels, requiredness]
+
+signals:
+  - name: gdrv_fault
+    net: GDRV_FAULT
+    direction: driver_to_mcu
+    voltage_domain: mcu_logic_unverified
+    polarity: active_low
+    required: unverified
+    safe_failure_state: output_disabled
+    evidence_status: design_derived_unverified
+  - name: gdrv_enable
+    net: GDRV_EN
+    direction: mcu_to_driver
+    voltage_domain: mcu_logic_unverified
+    polarity: active_high
+    required: unverified
+    safe_failure_state: output_disabled
+    evidence_status: design_derived_unverified
+  - name: gdrv_spi
+    nets: [GDRV_SPI_CS, GDRV_SPI_MISO, GDRV_SPI_MOSI, GDRV_SPI_CLK]
+    direction: bidirectional
+    voltage_domain: mcu_logic_unverified
+    polarity: non_boolean
+    required: unverified
+    safe_failure_state: output_disabled
+    evidence_status: blocked
+  - name: phase_current_sense
+    nets: [ISNS_U_OUT, ISNS_V_OUT, ISNS_W_OUT]
+    direction: analog_to_mcu
+    voltage_domain: analog_unverified
+    polarity: non_boolean
+    required: unverified
+    safe_failure_state: output_disabled
+    evidence_status: design_derived_unverified
+  - name: bus_and_temperature_sense
+    nets: [VBUS_SNS_OUT, VSNS_DCLINK, TEMP_NTC0, TEMP_NTC1]
+    direction: analog_to_mcu
+    voltage_domain: analog_unverified
+    polarity: non_boolean
+    required: unverified
+    safe_failure_state: output_disabled
+    evidence_status: design_derived_unverified
+  - name: can_primary_logic
+    nets: [CAN_TX, CAN_RX, CAN_STB]
+    direction: bidirectional
+    voltage_domain: mcu_logic_unverified
+    polarity: non_boolean
+    required: unverified
+    safe_failure_state: diagnostic_only
+    evidence_status: design_derived_unverified
+  - name: can_fd_logic
+    nets: [FDCAN_TX, FDCAN_RX, FDCAN_STB]
+    direction: bidirectional
+    voltage_domain: mcu_logic_unverified
+    polarity: non_boolean
+    required: unverified
+    safe_failure_state: diagnostic_only
+    evidence_status: design_derived_unverified
+  - name: rs485_logic
+    nets: [SCIB_TX_RS485, SCIB_RX_RS485, RS485_DE]
+    direction: bidirectional
+    voltage_domain: mcu_logic_unverified
+    polarity: non_boolean
+    required: unverified
+    safe_failure_state: diagnostic_only
+    evidence_status: design_derived_unverified
+  - name: scia_logic
+    nets: [SCIA_TX, SCIA_RX]
+    direction: bidirectional
+    voltage_domain: mcu_logic_unverified
+    polarity: non_boolean
+    required: unverified
+    safe_failure_state: diagnostic_only
+    evidence_status: design_derived_unverified
+  - name: jtag_debug
+    nets: [JTAG_TCK, JTAG_TMS, JTAG_TDI, JTAG_TDO]
+    direction: bidirectional
+    voltage_domain: mcu_logic_unverified
+    polarity: non_boolean
+    required: unverified
+    safe_failure_state: no_configuration
+    evidence_status: blocked
+  - name: position_feedback
+    nets: [EQEP1_A/HALL_A, EQEP1_B/HALL_B, EQEP1_STROBE/HALL_C, EQEP1_INDEX]
+    direction: external_to_mcu
+    voltage_domain: mcu_logic_unverified
+    polarity: unconfirmed
+    required: unverified
+    safe_failure_state: no_configuration
+    evidence_status: blocked
+  - name: pwm_to_driver
+    nets: [PWM1P, PWM1N, PWM2P, PWM2N, PWM3P, PWM3N]
+    direction: mcu_to_driver
+    voltage_domain: mcu_logic_unverified
+    polarity: unconfirmed
+    required: unverified
+    safe_failure_state: no_configuration
+    evidence_status: blocked
+
+safety_semantics:
+  - This draft contract grants no GPIO, ADC, PWM, SPI, or transceiver configuration.
+  - Any blocked or unresolved endpoint remains no_configuration.
+  - Driver, mapped DRV SPI, current, bus, and temperature anomalies require output_disabled.
+  - Communication and feedback anomalies are diagnostic_only until connector and runtime requirements are reviewed.
+  - JTAG is a blocked debug boundary and grants no target configuration, flashing, or probe permission.
+
+promotion_gates:
+  - Complete a pin-by-pin Main and connector review or obtain an authoritative source netlist.
+  - Confirm connector family, pinout, voltage level, polarity, and requiredness.
+  - Complete a direct Main/P301 review before using the JTAG header or selecting a probe cable.
+  - Complete hardware and firmware review before changing configuration_permission.

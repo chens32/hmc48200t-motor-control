@@ -1,0 +1,487 @@
+id: hmc-if-hmc48200t-rev-a-pre-silicon-v2
+type: integrated_drive_pre_silicon_io
+version: 2
+status: draft_unverified
+supersedes: hmc-if-hmc48200t-rev-a-pre-silicon-v1
+change_reason: >-
+  Separate label-derived evidence from configuration permission. The v1 records
+  gave several unproven active levels and output defaults a concrete value;
+  v2 represents those values as unconfirmed and blocks every signal.
+
+scope:
+  module_id: hmc-drive-hmc48200t-rev-a
+  hardware_rev: A
+  canonical_source: jlc-eda-main
+  source_review: main_mcp_audit_2026-07-16
+  source_review_boundary: component_pins_and_named_net_labels_only
+  configuration_permission: false
+  output_control_available: false
+
+configuration_boundary:
+  current_state: blocked
+  rule: >-
+    A signal can move out of blocked only after a direct, pin-by-pin Main and
+    connector review proves its MCU endpoint, direction, polarity, power-on
+    default, voltage domain, and applicable connector semantics.
+  forbidden_evidence: [device_typical_behavior, evm_or_umcl_mapping, odb_bom_pnp_only]
+  current_safe_failure_state: no_configuration
+
+connector:
+  family: unresolved
+  positions: unresolved
+  keying: unresolved
+  physical_pinout_status: blocked
+
+connector_evidence:
+  - id: jtag_p301
+    designator: P301
+    evidence_status: insufficient
+    canonical_main_endpoint_status: not_recorded_in_2026-07-16_audit
+    odb_crosscheck: "2026-07-15 ODB++: 14-pad IDC footprint; JTAG_TMS/TDI/TDO/TCK on P301 pads 1/3/7/11"
+    unresolved: [orientation, reference_voltage, reset_or_rtck_nets, voltage_domain, probe_compatibility]
+  - id: external_connector_set
+    evidence_status: insufficient
+    canonical_main_endpoint_status: connector_inventory_not_recorded_in_2026-07-16_audit
+    unresolved: [family, positions, keying, mating_parts, pinout, voltage_levels, requiredness]
+
+# MCU package-pad numbers are source-derived labels, not verified GPIO/pinmux bindings.
+# power_on_default applies only to MCU-driven outputs. not_applicable never asserts
+# an external electrical level for an input.
+signals:
+  - name: gdrv_fault
+    net: GDRV_FAULT
+    direction: driver_to_mcu
+    mcu_package_pad: 80
+    mcu_endpoint_status: design_derived_unverified
+    polarity: unconfirmed
+    power_on_default: not_applicable
+    voltage_domain: mcu_logic_unverified
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 80 and U401 pad 26"
+  - name: gdrv_enable
+    net: GDRV_EN
+    direction: mcu_to_driver
+    mcu_package_pad: 82
+    mcu_endpoint_status: design_derived_unverified
+    polarity: unconfirmed
+    power_on_default: unconfirmed
+    voltage_domain: mcu_logic_unverified
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 82 and U401 pad 31"
+  - name: gdrv_spi_chip_select
+    net: GDRV_SPI_CS
+    direction: mcu_to_driver
+    mcu_package_pad: 95
+    mcu_endpoint_status: design_derived_unverified
+    polarity: unconfirmed
+    power_on_default: unconfirmed
+    voltage_domain: mcu_logic_unverified
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 95 and U401 pad 30"
+  - name: gdrv_spi_miso
+    net: GDRV_SPI_MISO
+    direction: driver_to_mcu
+    mcu_package_pad: 97
+    mcu_endpoint_status: design_derived_unverified
+    polarity: non_boolean
+    power_on_default: not_applicable
+    voltage_domain: mcu_logic_unverified
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 97 and U401 pad 27"
+  - name: gdrv_spi_mosi
+    net: GDRV_SPI_MOSI
+    direction: mcu_to_driver
+    mcu_package_pad: 98
+    mcu_endpoint_status: design_derived_unverified
+    polarity: non_boolean
+    power_on_default: unconfirmed
+    voltage_domain: mcu_logic_unverified
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 98 and U401 pad 28"
+  - name: gdrv_spi_clock
+    net: GDRV_SPI_CLK
+    direction: mcu_to_driver
+    mcu_package_pad: unresolved
+    mcu_endpoint_status: blocked
+    polarity: non_boolean
+    power_on_default: unconfirmed
+    voltage_domain: mcu_logic_unverified
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U401 pad 29; no named U301 tie"
+  - name: phase_u_current
+    net: ISNS_U_OUT
+    direction: analog_to_mcu
+    mcu_package_pad: 19
+    mcu_endpoint_status: design_derived_unverified
+    polarity: non_boolean
+    power_on_default: not_applicable
+    voltage_domain: analog_unverified
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 19 and U401 pad 23"
+  - name: phase_v_current
+    net: ISNS_V_OUT
+    direction: analog_to_mcu
+    mcu_package_pad: 20
+    mcu_endpoint_status: design_derived_unverified
+    polarity: non_boolean
+    power_on_default: not_applicable
+    voltage_domain: analog_unverified
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 20 and U401 pad 22"
+  - name: phase_w_current
+    net: ISNS_W_OUT
+    direction: analog_to_mcu
+    mcu_package_pad: 21
+    mcu_endpoint_status: design_derived_unverified
+    polarity: non_boolean
+    power_on_default: not_applicable
+    voltage_domain: analog_unverified
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 21 and U401 pad 21"
+  - name: bus_voltage
+    net: VBUS_SNS_OUT
+    direction: analog_to_mcu
+    mcu_package_pad: 17
+    mcu_endpoint_status: design_derived_unverified
+    polarity: non_boolean
+    power_on_default: not_applicable
+    voltage_domain: analog_unverified
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 17"
+  - name: dclink_voltage
+    net: VSNS_DCLINK
+    direction: analog_to_mcu
+    mcu_package_pad: 18
+    mcu_endpoint_status: design_derived_unverified
+    polarity: non_boolean
+    power_on_default: not_applicable
+    voltage_domain: analog_unverified
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 18"
+  - name: temperature_ntc0
+    net: TEMP_NTC0
+    direction: analog_to_mcu
+    mcu_package_pad: 14
+    mcu_endpoint_status: design_derived_unverified
+    polarity: non_boolean
+    power_on_default: not_applicable
+    voltage_domain: analog_unverified
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 14"
+  - name: temperature_ntc1
+    net: TEMP_NTC1
+    direction: analog_to_mcu
+    mcu_package_pad: 15
+    mcu_endpoint_status: design_derived_unverified
+    polarity: non_boolean
+    power_on_default: not_applicable
+    voltage_domain: analog_unverified
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 15"
+  - name: can_primary_tx
+    net: CAN_TX
+    direction: mcu_to_transceiver
+    mcu_package_pad: 50
+    mcu_endpoint_status: design_derived_unverified
+    polarity: non_boolean
+    power_on_default: unconfirmed
+    voltage_domain: mcu_logic_unverified
+    connector_semantics: unconfirmed
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 50 and U302 pad 1"
+  - name: can_primary_rx
+    net: CAN_RX
+    direction: transceiver_to_mcu
+    mcu_package_pad: 51
+    mcu_endpoint_status: design_derived_unverified
+    polarity: non_boolean
+    power_on_default: not_applicable
+    voltage_domain: mcu_logic_unverified
+    connector_semantics: unconfirmed
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 51 and U302 pad 4"
+  - name: can_primary_standby
+    net: CAN_STB
+    direction: mcu_to_transceiver
+    mcu_package_pad: 52
+    mcu_endpoint_status: design_derived_unverified
+    polarity: unconfirmed
+    power_on_default: unconfirmed
+    voltage_domain: mcu_logic_unverified
+    connector_semantics: unconfirmed
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 52 and U302 pad 8"
+  - name: can_fd_tx
+    net: FDCAN_TX
+    direction: mcu_to_transceiver
+    mcu_package_pad: 48
+    mcu_endpoint_status: design_derived_unverified
+    polarity: non_boolean
+    power_on_default: unconfirmed
+    voltage_domain: mcu_logic_unverified
+    connector_semantics: unconfirmed
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 48 and U303 pad 1"
+  - name: can_fd_rx
+    net: FDCAN_RX
+    direction: transceiver_to_mcu
+    mcu_package_pad: 49
+    mcu_endpoint_status: design_derived_unverified
+    polarity: non_boolean
+    power_on_default: not_applicable
+    voltage_domain: mcu_logic_unverified
+    connector_semantics: unconfirmed
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 49 and U303 pad 4"
+  - name: can_fd_standby
+    net: FDCAN_STB
+    direction: mcu_to_transceiver
+    mcu_package_pad: 53
+    mcu_endpoint_status: design_derived_unverified
+    polarity: unconfirmed
+    power_on_default: unconfirmed
+    voltage_domain: mcu_logic_unverified
+    connector_semantics: unconfirmed
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 53 and U303 pad 8"
+  - name: rs485_tx
+    net: SCIB_TX_RS485
+    direction: mcu_to_transceiver
+    mcu_package_pad: 65
+    mcu_endpoint_status: design_derived_unverified
+    polarity: non_boolean
+    power_on_default: unconfirmed
+    voltage_domain: mcu_logic_unverified
+    connector_semantics: unconfirmed
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 65 and U304 pad 4"
+  - name: rs485_rx
+    net: SCIB_RX_RS485
+    direction: transceiver_to_mcu
+    mcu_package_pad: 66
+    mcu_endpoint_status: design_derived_unverified
+    polarity: non_boolean
+    power_on_default: not_applicable
+    voltage_domain: mcu_logic_unverified
+    connector_semantics: unconfirmed
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 66 and U304 pad 1"
+  - name: rs485_driver_enable
+    net: RS485_DE
+    direction: mcu_to_transceiver
+    mcu_package_pad: 67
+    mcu_endpoint_status: design_derived_unverified
+    polarity: unconfirmed
+    power_on_default: unconfirmed
+    voltage_domain: mcu_logic_unverified
+    connector_semantics: unconfirmed
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 67 and U304 pads 2/3"
+  - name: scia_tx
+    net: SCIA_TX
+    direction: mcu_to_connector
+    mcu_package_pad: 100
+    mcu_endpoint_status: design_derived_unverified
+    polarity: non_boolean
+    power_on_default: unconfirmed
+    voltage_domain: mcu_logic_unverified
+    connector_semantics: unconfirmed
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 100"
+  - name: scia_rx
+    net: SCIA_RX
+    direction: connector_to_mcu
+    mcu_package_pad: 1
+    mcu_endpoint_status: design_derived_unverified
+    polarity: non_boolean
+    power_on_default: not_applicable
+    voltage_domain: mcu_logic_unverified
+    connector_semantics: unconfirmed
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 1"
+  - name: jtag_tck
+    net: JTAG_TCK
+    direction: connector_to_mcu
+    mcu_package_pad: 60
+    mcu_endpoint_status: design_derived_unverified
+    polarity: non_boolean
+    power_on_default: not_applicable
+    voltage_domain: mcu_logic_unverified
+    connector_semantics: unconfirmed
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 60 and P301 pad 11"
+  - name: jtag_tms
+    net: JTAG_TMS
+    direction: connector_to_mcu
+    mcu_package_pad: 62
+    mcu_endpoint_status: design_derived_unverified
+    polarity: non_boolean
+    power_on_default: not_applicable
+    voltage_domain: mcu_logic_unverified
+    connector_semantics: unconfirmed
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 62 and P301 pad 1"
+  - name: jtag_tdi
+    net: JTAG_TDI
+    direction: connector_to_mcu
+    mcu_package_pad: 63
+    mcu_endpoint_status: design_derived_unverified
+    polarity: non_boolean
+    power_on_default: not_applicable
+    voltage_domain: mcu_logic_unverified
+    connector_semantics: unconfirmed
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 63 and P301 pad 3"
+  - name: jtag_tdo
+    net: JTAG_TDO
+    direction: mcu_to_connector
+    mcu_package_pad: 61
+    mcu_endpoint_status: design_derived_unverified
+    polarity: non_boolean
+    power_on_default: unconfirmed
+    voltage_domain: mcu_logic_unverified
+    connector_semantics: unconfirmed
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 61 and P301 pad 7"
+  - name: eqep_hall_a
+    net: EQEP1_A/HALL_A
+    direction: connector_to_mcu
+    mcu_package_pad: 9
+    mcu_endpoint_status: design_derived_unverified
+    polarity: unconfirmed
+    power_on_default: not_applicable
+    voltage_domain: mcu_logic_unverified
+    connector_semantics: unconfirmed
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 9"
+  - name: eqep_hall_b
+    net: EQEP1_B/HALL_B
+    direction: connector_to_mcu
+    mcu_package_pad: 10
+    mcu_endpoint_status: design_derived_unverified
+    polarity: unconfirmed
+    power_on_default: not_applicable
+    voltage_domain: mcu_logic_unverified
+    connector_semantics: unconfirmed
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 10"
+  - name: eqep_strobe_hall_c
+    net: EQEP1_STROBE/HALL_C
+    direction: connector_to_mcu
+    mcu_package_pad: 11
+    mcu_endpoint_status: design_derived_unverified
+    polarity: unconfirmed
+    power_on_default: not_applicable
+    voltage_domain: mcu_logic_unverified
+    connector_semantics: unconfirmed
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 11"
+  - name: eqep_index
+    net: EQEP1_INDEX
+    direction: connector_to_mcu
+    mcu_package_pad: 12
+    mcu_endpoint_status: design_derived_unverified
+    polarity: unconfirmed
+    power_on_default: not_applicable
+    voltage_domain: mcu_logic_unverified
+    connector_semantics: unconfirmed
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U301 pad 12"
+  - name: pwm1p
+    net: PWM1P
+    direction: mcu_to_driver
+    mcu_package_pad: unresolved
+    mcu_endpoint_status: blocked
+    polarity: unconfirmed
+    power_on_default: unconfirmed
+    voltage_domain: mcu_logic_unverified
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U401 pad 32; no named U301 tie"
+  - name: pwm1n
+    net: PWM1N
+    direction: mcu_to_driver
+    mcu_package_pad: unresolved
+    mcu_endpoint_status: blocked
+    polarity: unconfirmed
+    power_on_default: unconfirmed
+    voltage_domain: mcu_logic_unverified
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U401 pad 33; no named U301 tie"
+  - name: pwm2p
+    net: PWM2P
+    direction: mcu_to_driver
+    mcu_package_pad: unresolved
+    mcu_endpoint_status: blocked
+    polarity: unconfirmed
+    power_on_default: unconfirmed
+    voltage_domain: mcu_logic_unverified
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U401 pad 34; no named U301 tie"
+  - name: pwm2n
+    net: PWM2N
+    direction: mcu_to_driver
+    mcu_package_pad: unresolved
+    mcu_endpoint_status: blocked
+    polarity: unconfirmed
+    power_on_default: unconfirmed
+    voltage_domain: mcu_logic_unverified
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U401 pad 35; no named U301 tie"
+  - name: pwm3p
+    net: PWM3P
+    direction: mcu_to_driver
+    mcu_package_pad: unresolved
+    mcu_endpoint_status: blocked
+    polarity: unconfirmed
+    power_on_default: unconfirmed
+    voltage_domain: mcu_logic_unverified
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U401 pad 36; no named U301 tie"
+  - name: pwm3n
+    net: PWM3N
+    direction: mcu_to_driver
+    mcu_package_pad: unresolved
+    mcu_endpoint_status: blocked
+    polarity: unconfirmed
+    power_on_default: unconfirmed
+    voltage_domain: mcu_logic_unverified
+    safe_failure_state: no_configuration
+    configuration_status: blocked
+    source_reference: "Main MCP audit 2026-07-16; ODB++ U401 pad 37; no named U301 tie"

@@ -1,0 +1,62 @@
+id: hmc-drive-48v-bus25a-foc-beta-rev-a
+type: integrated_drive
+hardware_rev: A
+status: concept
+release_stage: beta
+
+summary: "48 V DC bus 25 A beta FOC integrated drive board"
+
+architecture:
+  style: integrated_control_power_board
+  control_power_partition: same_pcb
+  isolation: non_isolated
+
+mcu:
+  vendor: ti
+  family: c2000
+  part: tms320f280039c
+
+electrical:
+  bus_voltage_v:
+    min: 12
+    nominal: 48
+    max: 60
+  bus_current_a:
+    continuous: 25
+    peak: 40
+  phase_current_a:
+    continuous_rms: 40
+    short_time_rms: 60
+    short_time_duration_s: 10
+    sense_range_peak: 90
+    hardware_trip_peak: 110
+  topology: three_phase_inverter
+  current_sense: three_shunt_low_side
+
+external_interfaces:
+  dc_input: hmc-if-dc-bus-v1
+  motor_output: hmc-if-motor-3ph-v1
+  position_feedback:
+    - hmc-if-hall-3ch-v1
+    - hmc-if-encoder-abz-v1
+  communication:
+    - hmc-if-can-v1
+    - hmc-if-uart-debug-v1
+  brake: null
+
+protection:
+  over_current: hardware_trip
+  over_voltage: firmware_adc
+  over_temperature: ntc_adc
+  fault_latching: required
+
+firmware:
+  compatible_profiles:
+    - foc_3shunt_v1
+
+verification:
+  status: unverified
+  evidence: []
+
+known_limits:
+  - Beta test module; not release approved.

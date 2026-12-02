@@ -1,0 +1,71 @@
+id: hmc-drive-hmc48200t-rev-a
+type: integrated_drive
+hardware_rev: A
+status: concept
+
+summary: "HMC48200T Rev A design-derived, output-disabled pre-silicon integrated drive record"
+
+design_evidence:
+  canonical_source: jlc-eda-main
+  source_review: main_mcp_audit_2026-07-16
+  cross_check_exports: odb_bom_pick_and_place_2026-07-15
+  evidence_status: design_derived_unverified
+
+architecture:
+  style: integrated_control_power_board
+  control_power_partition: same_pcb
+  isolation: unverified
+
+mcu:
+  vendor: ti
+  family: c2000
+  part: tms320f280039c
+  evidence_status: design_derived_unverified
+
+electrical:
+  topology: design_derived_unverified_three_phase_inverter
+  current_sense: design_derived_unverified_three_shunt_low_side
+  bus_voltage_v: unverified
+  bus_current_a: unverified
+  phase_current_a: unverified
+
+power_stage:
+  gate_driver_part: drv8353srtat
+  gate_driver_evidence_status: design_derived_unverified
+  gate_driver_configuration: blocked
+  mosfet_selection: unverified
+
+interfaces:
+  pre_silicon_io: hmc-if-hmc48200t-rev-a-pre-silicon-v2
+  physical_connector_status: blocked
+  external_connector_set: blocked
+
+protection:
+  hardware_configuration: blocked
+  fault_behavior: blocked_pending_direct_main_proof
+  power_up_output_default: not_configured
+
+firmware:
+  platform: ti-c2000-f28003x
+  board_binding: hmc48200t-rev-a
+  smoke_application: hmc48200t-pre-silicon-smoke
+  output_control_available: false
+  configuration_permission: false
+
+verification:
+  status: unverified
+  evidence:
+    - verification/hmc48200t-rev-a-main-mcp-audit.md
+    - verification/hmc48200t-rev-a-pre-silicon.md
+    - verification/hmc48200t-rev-a-first-board-test-plan.md
+  required_before_evt:
+    - authoritative_source_netlist_or_pin_by_pin_main_review
+    - direct_main_p301_and_external_connector_review
+    - controlled_first_board_test_plan_execution
+    - human_safety_and_firmware_review
+
+known_limits:
+  - This record is concept-only and does not establish firmware support.
+  - No bus-current, phase-current, thermal, overcurrent, or fault-shutdown capability is claimed.
+  - PWM, DRV SPI clock, ADC, eQEP/Hall, JTAG/P301, and external connector endpoints remain blocked or unverified.
+  - No target flashing, hardware configuration, motor connection, or power test has been performed.

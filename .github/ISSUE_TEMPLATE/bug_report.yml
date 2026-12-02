@@ -1,0 +1,31 @@
+name: Bug report
+description: Report a reproducible software or documentation issue
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Do not attach credentials or energize hardware to reproduce a report. Hardware validation is separate from host testing.
+  - type: input
+    id: revision
+    attributes:
+      label: Commit and hardware revision
+      description: State the exact commit; use not applicable for host-only issues.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps, expected behavior, and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sanitized test output and environment
+      description: Distinguish simulation, host tests, compilation, and physical measurements.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety impact
+      options:
+        - label: May affect protection, calibration, startup/shutdown, Flash layout, or board bindings

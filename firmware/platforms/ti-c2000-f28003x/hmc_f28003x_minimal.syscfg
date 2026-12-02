@@ -1,0 +1,10 @@
+/**
+ * HMC pre-silicon baseline. This contains device support only: no GPIO,
+ * ePWM, ADC, communication peripheral, or power-output configuration.
+ *
+ * The CMake target supplies the device and C2000Ware product metadata. SysConfig
+ * 1.28 has only the F28003x 100PZ family selector, so its generated metadata is
+ * not treated as proof of an exact F280039C part selection.
+ */
+
+const deviceSupport = scripting.addModule("/driverlib/device_support.js");

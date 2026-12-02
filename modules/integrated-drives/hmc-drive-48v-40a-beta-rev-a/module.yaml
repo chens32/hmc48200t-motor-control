@@ -1,0 +1,150 @@
+id: hmc-drive-48v-40a-beta-rev-a
+type: integrated_drive
+hardware_rev: A
+status: concept
+release_stage: beta
+
+summary: "48 V universal beta integrated motor-control drive, 40 A RMS phase current"
+
+requirements:
+  intended_use: "Universal beta motor-control and FOC test platform"
+  target_motor_type: universal_pmsm_bldc
+  control_method: FOC
+  target_environment: TBD
+  unsupported_cases: []
+
+architecture:
+  style: integrated_control_power_board
+  control_power_partition: same_pcb
+  isolation: non_isolated
+  sensor_feedback: swappable_sensor_daughterboard
+
+mcu:
+  vendor: ti
+  family: c2000
+  part: tms320f280039c
+
+electrical:
+  bus_voltage_v:
+    nominal: 48
+    operating_min: 24
+    operating_max: 60
+    absolute_max: 70
+  bus_current_a:
+    continuous: 25
+    peak: 35
+    peak_duration_s: 10
+  phase_current_a:
+    continuous_rms: 40
+    short_time_rms: 50
+    short_time_duration_s: 10
+    sense_range_peak: 100
+    hardware_trip_peak: 120
+  topology: three_phase_inverter
+  current_sense: three_shunt_low_side
+  pwm_frequency_khz:
+    min: 16
+    max: 35
+
+thermal:
+  cooling_method: case_conducted
+  ambient_temp_c: TBD
+  max_mosfet_temp_c: TBD
+  max_pcb_temp_c: TBD
+  max_shunt_temp_c: TBD
+  case_max_temp_c: TBD
+  continuous_current_test_duration_min: TBD
+  over_temperature_trip_c: 110
+
+power_stage:
+  mosfet_part: TBD
+  mosfet_voltage_rating_v: 100
+  gate_driver_part: TBD
+  gate_driver_voltage_rating_v: 100
+  shunt_resistance_mohm: TBD
+  shunt_power_w: TBD
+  shunt_tolerance_percent: TBD
+  current_sense_amplifier: TBD
+  current_sense_gain: TBD
+  pcb_copper_oz: TBD
+
+sensing:
+  adc_reference_v: TBD
+  current_zero_offset_v: TBD
+  current_sense_bandwidth_khz: TBD
+  bus_voltage_divider_ratio: TBD
+  temperature_sensor_type: TBD
+
+protection:
+  over_current: hardware_trip
+  hardware_trip_peak_a: 120
+  bus_over_voltage_trip_v: 64
+  bus_under_voltage_trip_v: 18
+  dc_bus_hardware_shutdown_clamp_v: 70
+  over_temperature_trip_c: 110
+  fault_latching: required
+  fault_clear_condition: TBD
+  gate_enable_default: disabled
+  power_up_output_default: disabled
+  over_current_source: TBD
+  clamp_shutdown_implementation: TBD
+
+external_interfaces:
+  dc_input: TBD
+  motor_output: TBD
+  sensor_feedback:
+    planned_interface: hmc-if-sensor-feedback-v1
+    status: TBD
+  communication: TBD
+  uart_debug: TBD
+  usb: TBD
+  enable_or_estop_input: TBD
+  brake: TBD
+
+firmware:
+  compatible_profiles:
+    - foc_3shunt_v1
+  control_modes:
+    - current_loop
+    - speed_loop
+  sensor_feedback_support: TBD
+  parameter_storage: TBD
+  communication_protocol: TBD
+
+bringup_limits:
+  first_power_on_bus_voltage_v_max: TBD
+  first_power_on_bus_current_a_max: TBD
+  first_pwm_test_bus_voltage_v_max: TBD
+  first_pwm_test_phase_current_a_rms_max: TBD
+  first_motor_test_bus_voltage_v_max: TBD
+  first_motor_test_phase_current_a_rms_max: TBD
+  unlock_48v_requires:
+    - power_bringup_passed
+    - pwm_deadtime_verified
+    - adc_offset_calibrated
+    - current_direction_verified
+    - hardware_trip_test_passed
+    - over_voltage_trip_test_passed
+
+verification:
+  status: unverified
+  evidence: []
+  required_tests:
+    - requirements_review
+    - schematic_review
+    - layout_review
+    - power_bringup
+    - pwm_bringup
+    - adc_calibration
+    - hardware_trip_test
+    - open_loop_motor_test
+    - closed_loop_foc_test
+    - thermal_test
+    - fault_injection_test
+
+known_limits:
+  - Beta module; not release approved.
+  - External interfaces are not fully defined.
+  - Sensor-feedback daughterboard interface is planned but not yet defined.
+  - Current sensing chain is not selected.
+  - Power devices and gate driver are not selected.

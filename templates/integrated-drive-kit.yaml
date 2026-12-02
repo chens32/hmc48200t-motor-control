@@ -1,0 +1,42 @@
+id: hmc-kit-48v-bus25a-foc-beta-rev-a
+type: kit
+status: concept
+release_stage: beta
+architecture: integrated_drive_kit
+
+modules:
+  integrated_drive: hmc-drive-48v-bus25a-foc-beta-rev-a
+  peripherals:
+    position_feedback: null
+    brake: null
+
+firmware:
+  app: foc_current_speed_loop
+  profile: foc_3shunt_v1
+  version: 0.1.0
+  commit: null
+
+validated_limits:
+  bus_voltage_v: null
+  bus_current_a_continuous: null
+  phase_current_a_continuous_rms: null
+  phase_current_a_peak: null
+  motor_type: null
+
+compatibility_status: unverified
+
+verification:
+  requirements_review: pending
+  power_bringup: pending
+  pwm_bringup: pending
+  adc_calibration: pending
+  protection_validation: pending
+  open_loop_motor_test: pending
+  closed_loop_motor_test: pending
+  thermal_test: pending
+  regression_test: pending
+  evidence: []
+
+known_limits:
+  - Beta test kit; not release approved.
+unsupported_cases: []

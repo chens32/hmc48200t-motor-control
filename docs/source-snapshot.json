@@ -1,0 +1,1056 @@
+{
+  "snapshot_type": "working-tree source snapshot, not git-history mirror",
+  "sdk_base_commit": "89780241e4f21beecb6b5829420bafceb1d917cd",
+  "sdk_base_branch": "codex/hmc48200t-low-voltage-preflight",
+  "sdk_origin": "https://github.com/Shanghai-HAAVK/haavk-motor-control.git",
+  "ccs_base_commit": "00a08984b573e75fcea36b9aa2d3ee6b8174cbeb",
+  "ccs_base_branch": "codex/hmc48200t-board-adaptation",
+  "ccs_modules_include_uncommitted_work": true,
+  "firmware_candidate": "0.1.0-alpha.31",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "category": "sdk",
+      "bytes": 476,
+      "sha256": "25f795920ac023ac8728b6acf080ba98af22ccc3aa245034cb6713eb7a2f57af"
+    },
+    {
+      "path": ".github/CODEOWNERS",
+      "category": "sdk",
+      "bytes": 1310,
+      "sha256": "d8162c7cf2ad5dea674675aa2ae21fdc86c381de9187e3ca40c326ba57445254"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/kit-verification.md",
+      "category": "sdk",
+      "bytes": 579,
+      "sha256": "13ecef9a1f416c7a1b14091d1b5f51fc0d6ed260d69a0ff1f00b91a042218beb"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/module-request.md",
+      "category": "sdk",
+      "bytes": 488,
+      "sha256": "3390bb74d4cee5f3bfdd41f9a72a272a5dcedb136709414e99f00ca4ef1186c8"
+    },
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "category": "sdk",
+      "bytes": 1213,
+      "sha256": "4def8bd552242338817f122b1b252a43127f4a73036ccad9123233c7fff9315a"
+    },
+    {
+      "path": ".github/workflows/validate.yml",
+      "category": "sdk",
+      "bytes": 984,
+      "sha256": "962b7a81c257d6f77872e76dd62173cb7329a651661f2f8836b0e72ec1ec60e6"
+    },
+    {
+      "path": ".gitignore",
+      "category": "sdk",
+      "bytes": 512,
+      "sha256": "2f16bb814a548b692a71355ec5261eb950f284cb5b980cc534dcc930836619eb"
+    },
+    {
+      "path": "AGENTS.md",
+      "category": "sdk",
+      "bytes": 3775,
+      "sha256": "d242823af1fde55a2982486a8ec6987ea1b3baeb2012844cd70d20b607faea4b"
+    },
+    {
+      "path": "CMakeLists.txt",
+      "category": "sdk",
+      "bytes": 285,
+      "sha256": "ebdef28f3ef441e860f9e0221b8c5ad4c0dd795c3662a1b8fbdb66d59e94dbbb"
+    },
+    {
+      "path": "README.md",
+      "category": "sdk",
+      "bytes": 2175,
+      "sha256": "f449eb2e42dcf50fc30b90cee24b97607fb4f41b3c520d3db748af4379c10d44"
+    },
+    {
+      "path": "ai_context/compatibility-matrix.md",
+      "category": "sdk",
+      "bytes": 617,
+      "sha256": "6f1204dca8b380669757f2ffc7bee8f269734222940e01d76f1d7023cbc3bdcd"
+    },
+    {
+      "path": "ai_context/decisions/2026-07-15-motorcontrol-sdk-reference-boundary.md",
+      "category": "sdk",
+      "bytes": 2642,
+      "sha256": "d6546942e031213dfc5e4bfd00947f907dd388284d9a3da489a68d8440b3db22"
+    },
+    {
+      "path": "ai_context/decisions/2026-07-15-sdk-architecture.md",
+      "category": "sdk",
+      "bytes": 2676,
+      "sha256": "efa98c214c40fb9b3b5264cf57e91b3c508f84a6ba98adac9e08844d17eab748"
+    },
+    {
+      "path": "ai_context/decisions/2026-07-15-sdk-configuration-and-parameters.md",
+      "category": "sdk",
+      "bytes": 2451,
+      "sha256": "5ce70a5e327435c0eb87853fec43c2c7f55324f09af09f04ce2eb85710584a7d"
+    },
+    {
+      "path": "ai_context/decisions/2026-07-16-hmc48200t-pre-silicon-platform.md",
+      "category": "sdk",
+      "bytes": 3176,
+      "sha256": "b10d68a45c9a05b99788c0131aa00dcb7709aedf46141a7f2627dad8429400f9"
+    },
+    {
+      "path": "ai_context/decisions/2026-07-17-pre-silicon-watchdog-and-artifact-audit.md",
+      "category": "sdk",
+      "bytes": 2536,
+      "sha256": "008263e40de220c6a5c97c6b82c64f8e2721ec9b641a620f3051c6bf3e5e2706"
+    },
+    {
+      "path": "ai_context/decisions/2026-08-01-hmc48200t-target-debugger-startup-boundary.md",
+      "category": "sdk",
+      "bytes": 3699,
+      "sha256": "1c6042f87a756170b35697027e884f24241651a6a762c5c699af20b328195ce3"
+    },
+    {
+      "path": "ai_context/decisions/2026-08-02-hmc48200t-pre-silicon-evidence-blocking.md",
+      "category": "sdk",
+      "bytes": 4656,
+      "sha256": "ee8eff70dd00225ade81531237a7d271798faefea4ffb6b5f6992d61cf7135e0"
+    },
+    {
+      "path": "ai_context/decisions/README.md",
+      "category": "sdk",
+      "bytes": 317,
+      "sha256": "fafd6ad572c5e724c042de4c2e40a29160b27dd6456555eb51ee08ef148a8553"
+    },
+    {
+      "path": "ai_context/logs/README.md",
+      "category": "sdk",
+      "bytes": 182,
+      "sha256": "eae35d0973edcfec2fe8e02792f18ad1459d9fd4f4bc9bf572bdd319428f579e"
+    },
+    {
+      "path": "ai_context/module-registry.md",
+      "category": "sdk",
+      "bytes": 762,
+      "sha256": "5eb0a44bd94e6e962e8464cad80ec1aa7e005dd4a86be350e704e8d5d6a9bea0"
+    },
+    {
+      "path": "ai_context/project-memory.md",
+      "category": "sdk",
+      "bytes": 1646,
+      "sha256": "e5a18ab40915a5a8f39e850995b7c7fdf468cd1fad0a84451b971940ddc3e320"
+    },
+    {
+      "path": "docs/README.md",
+      "category": "sdk",
+      "bytes": 375,
+      "sha256": "bf2de0a18ecf8b4036d8c08182078a46aeac0bd4494b2ff122d000aeb3c6d412"
+    },
+    {
+      "path": "docs/firmware/motorcontrol-sdk-reference-plan.md",
+      "category": "sdk",
+      "bytes": 4345,
+      "sha256": "9c44fc03d7fc5a7d5393a96dbaa58bbee917367e2014b47ae8a5c5ea5225b45a"
+    },
+    {
+      "path": "firmware/CMakeLists.txt",
+      "category": "sdk",
+      "bytes": 181,
+      "sha256": "38b2a4ce1344763a6997b881c30e742e92be95cbf68a6db89b391210550f71e3"
+    },
+    {
+      "path": "firmware/README.md",
+      "category": "sdk",
+      "bytes": 1525,
+      "sha256": "c41a747cc70f242f2e7df8e5d77214e2742831b47217d389df2ca13d74dead4d"
+    },
+    {
+      "path": "firmware/apps/CMakeLists.txt",
+      "category": "sdk",
+      "bytes": 89,
+      "sha256": "84a4a4b94ee7b24f74efc3aee400de01a977529e86bd232c10b2a0f548c9a3bd"
+    },
+    {
+      "path": "firmware/apps/README.md",
+      "category": "sdk",
+      "bytes": 630,
+      "sha256": "438299bc87b88dfc43b1d91ad2e899a142e108f11aece3ad8cb1432292ee5202"
+    },
+    {
+      "path": "firmware/apps/hmc48200t-pre-silicon-smoke/CMakeLists.txt",
+      "category": "sdk",
+      "bytes": 151,
+      "sha256": "b2deaf6236be41415a07c45e9bf5f6eb74f502330a96d1a0ce37158f77d93abb"
+    },
+    {
+      "path": "firmware/apps/hmc48200t-pre-silicon-smoke/README.md",
+      "category": "sdk",
+      "bytes": 329,
+      "sha256": "fe0be6182d1aa8f184684dcdb34e1641b4375bd05d99274faa4a917d04adcc25"
+    },
+    {
+      "path": "firmware/apps/hmc48200t-pre-silicon-smoke/src/main.c",
+      "category": "sdk",
+      "bytes": 659,
+      "sha256": "fdcd576b2f30165337acc1677833d9edac11d7ed9127dd14ae0b243a30befa32"
+    },
+    {
+      "path": "firmware/boards/CMakeLists.txt",
+      "category": "sdk",
+      "bytes": 34,
+      "sha256": "b20175c13b06b6d5d657e3d0aacb3a87d27d4aed9aaa8aced4b6573c27770c99"
+    },
+    {
+      "path": "firmware/boards/README.md",
+      "category": "sdk",
+      "bytes": 397,
+      "sha256": "3ae6b0ea4bc85b83750b4a65e5c2abaf930cc5afdc99b42ebb56198ded8b1112"
+    },
+    {
+      "path": "firmware/boards/hmc48200t-rev-a/CMakeLists.txt",
+      "category": "sdk",
+      "bytes": 555,
+      "sha256": "9a019c99e53a861e794683cf07925c7ec728607789323b061439c900f26d8c09"
+    },
+    {
+      "path": "firmware/boards/hmc48200t-rev-a/README.md",
+      "category": "sdk",
+      "bytes": 1909,
+      "sha256": "e121ece44dd0f0326a1f5fbc241d1f930acf884e9908b2e6af6a31008ad2bed2"
+    },
+    {
+      "path": "firmware/boards/hmc48200t-rev-a/blocked-items.md",
+      "category": "sdk",
+      "bytes": 2350,
+      "sha256": "6ac22e03a321f62ccfc0a178e7c091fe7cd746e77e9fb9538032dd39f51176a2"
+    },
+    {
+      "path": "firmware/boards/hmc48200t-rev-a/design-evidence.md",
+      "category": "sdk",
+      "bytes": 5203,
+      "sha256": "08d634f435a8e23b7aff62636f7cf90d5f76ed3b6f4eae9c8ec67b9d871004e8"
+    },
+    {
+      "path": "firmware/boards/hmc48200t-rev-a/include/hmc_board/hmc_hmc48200t_rev_a.h",
+      "category": "sdk",
+      "bytes": 5154,
+      "sha256": "e5f1dd76328644b16a0d57b0171cd56e0e176fbcfbf1e9381d53899d2127b137"
+    },
+    {
+      "path": "firmware/boards/hmc48200t-rev-a/src/hmc_hmc48200t_rev_a.c",
+      "category": "sdk",
+      "bytes": 24657,
+      "sha256": "b7bf7afa0f4a61eac3dfc3a08900ecfd4e8f43ebb944d12fe10ec05178ef401a"
+    },
+    {
+      "path": "firmware/common/CMakeLists.txt",
+      "category": "sdk",
+      "bytes": 499,
+      "sha256": "0d27f96528358a37aae7195037697eb15ff54194a0f264cf4cf232d39645005e"
+    },
+    {
+      "path": "firmware/common/README.md",
+      "category": "sdk",
+      "bytes": 807,
+      "sha256": "1ba66bd034e04edc0d31b583eae8299c15a4daad0937f9719ec1eeadc3fbc6a2"
+    },
+    {
+      "path": "firmware/common/include/hmc/hmc_fault.h",
+      "category": "sdk",
+      "bytes": 1154,
+      "sha256": "fdc6fd219a22817964e7e6b9ea09f050d7b46ef27819864ed2c7f7e0c1316ea8"
+    },
+    {
+      "path": "firmware/common/include/hmc/hmc_parameters.h",
+      "category": "sdk",
+      "bytes": 1705,
+      "sha256": "f20751040bc57cf87051adc269226d13b9513209687169ebc7f465f268047f03"
+    },
+    {
+      "path": "firmware/common/include/hmc/hmc_platform.h",
+      "category": "sdk",
+      "bytes": 802,
+      "sha256": "377035f572f94f51ccf95b3878adb71eda7434bd6efabf5d4aa7582860e484b5"
+    },
+    {
+      "path": "firmware/common/include/hmc/hmc_state_machine.h",
+      "category": "sdk",
+      "bytes": 1568,
+      "sha256": "336e12df9a85bc1c8f06f16a8bf9cab6a35b0a880bed04198275ee988c49237c"
+    },
+    {
+      "path": "firmware/common/include/hmc/hmc_status.h",
+      "category": "sdk",
+      "bytes": 324,
+      "sha256": "289fc01aecba086dee716e2393d807a70e1de71f653d612718d32f4f586694d2"
+    },
+    {
+      "path": "firmware/common/src/hmc_fault.c",
+      "category": "sdk",
+      "bytes": 2507,
+      "sha256": "30dcf59e94515c4217c5a2f449fcf9d6eb1698f6ec2011ba504a8a0e03541206"
+    },
+    {
+      "path": "firmware/common/src/hmc_parameters.c",
+      "category": "sdk",
+      "bytes": 2183,
+      "sha256": "53be23ea8351f2d6f1324751d805582770b1de5f055c6081eee71618ead3ec61"
+    },
+    {
+      "path": "firmware/common/src/hmc_platform.c",
+      "category": "sdk",
+      "bytes": 1006,
+      "sha256": "82a91d82dcac1207bbbf35aae5cc18598f8605c2015f60719a68c8bab9d07140"
+    },
+    {
+      "path": "firmware/common/src/hmc_state_machine.c",
+      "category": "sdk",
+      "bytes": 3812,
+      "sha256": "0bbb3144412cc380efa319251e99718ef5edebd679857024a8bad808a954c1ca"
+    },
+    {
+      "path": "firmware/common/src/hmc_status.c",
+      "category": "sdk",
+      "bytes": 714,
+      "sha256": "2d003083fa3a2be77e7c7a5178165c3ffe53255db0181fce265fa8e9cdd8294c"
+    },
+    {
+      "path": "firmware/platforms/CMakeLists.txt",
+      "category": "sdk",
+      "bytes": 78,
+      "sha256": "a935e5d517a864aa590b9ed4473888c01857ac46d0c40c95acb36035b443fbce"
+    },
+    {
+      "path": "firmware/platforms/README.md",
+      "category": "sdk",
+      "bytes": 593,
+      "sha256": "bd186875d50cb54073c55bc7faede4ca30c5509a894b05a470361e0f5babc1ea"
+    },
+    {
+      "path": "firmware/platforms/ti-c2000-f28003x/CMakeLists.txt",
+      "category": "sdk",
+      "bytes": 7524,
+      "sha256": "d1a8256254314aa84cff68a0ee0f4a6010f7c41dc9bcfbb501e0c482d3aee475"
+    },
+    {
+      "path": "firmware/platforms/ti-c2000-f28003x/README.md",
+      "category": "sdk",
+      "bytes": 3197,
+      "sha256": "15e20b74bc9a5b3a7c8d33943616a22e4c5cab50c0a6435035a64871a3badc1e"
+    },
+    {
+      "path": "firmware/platforms/ti-c2000-f28003x/cmake/ti-c2000-f28003x.cmake",
+      "category": "sdk",
+      "bytes": 1309,
+      "sha256": "3ccdb42bf4530c3d7c86d3e470d1569ab94f917b416757753fe0b35888c5752d"
+    },
+    {
+      "path": "firmware/platforms/ti-c2000-f28003x/hmc_f28003x_minimal.syscfg",
+      "category": "sdk",
+      "bytes": 455,
+      "sha256": "1a3a24021402f04fd9afe38711c2dbc6152ed22f73937163b2497e036a2286dd"
+    },
+    {
+      "path": "firmware/platforms/ti-c2000-f28003x/include/hmc_platform/hmc_f28003x_platform.h",
+      "category": "sdk",
+      "bytes": 203,
+      "sha256": "d4f9093c0347b660d8be86722f6f5a69f72a0862aaba1454b2a0a2ab8b743214"
+    },
+    {
+      "path": "firmware/platforms/ti-c2000-f28003x/src/hmc_f28003x_codestart.asm",
+      "category": "sdk",
+      "bytes": 308,
+      "sha256": "e9c01dc6adb860ca7a3556c1c7b670f9ef8f010d0f9917054f4ed56e4fb500a0"
+    },
+    {
+      "path": "firmware/platforms/ti-c2000-f28003x/src/hmc_f28003x_platform.c",
+      "category": "sdk",
+      "bytes": 1724,
+      "sha256": "7a1292852f650432c19b570239138f958b1590e17284917a19e4ffaa50e247bb"
+    },
+    {
+      "path": "firmware/tests/CMakeLists.txt",
+      "category": "sdk",
+      "bytes": 23,
+      "sha256": "ba7067d021d7a3399546143c05f6764ec46ac688e15e178b3763b20b732f6a3f"
+    },
+    {
+      "path": "firmware/tests/README.md",
+      "category": "sdk",
+      "bytes": 259,
+      "sha256": "9a699c74a6b737495f53fb5f92d55fdb709690dfbdb6a65402062490b1116075"
+    },
+    {
+      "path": "firmware/tests/host/CMakeLists.txt",
+      "category": "sdk",
+      "bytes": 980,
+      "sha256": "9be44cf4af0f9aac4edf57006f24a24d71fa188858cb5db622e1193fefd5ec84"
+    },
+    {
+      "path": "firmware/tests/host/test_hmc_common.c",
+      "category": "sdk",
+      "bytes": 10621,
+      "sha256": "54d1f3838ea94b057ac4442a0855455ccf69506d6d819a461cd92ab1770641f0"
+    },
+    {
+      "path": "firmware/tests/host/test_hmc_hmc48200t_rev_a.c",
+      "category": "sdk",
+      "bytes": 28939,
+      "sha256": "a0fd0babc516d13ff6f7ddf7c0d0b17c26c9e151d6f1fc88c08246686707af34"
+    },
+    {
+      "path": "firmware/toolchains/README.md",
+      "category": "sdk",
+      "bytes": 360,
+      "sha256": "70bd4ed23c72e1442f00f62f3f5b19aedf0910b2d1e733511b605d684358eb3f"
+    },
+    {
+      "path": "firmware/toolchains/ti-c2000-f28003x.yaml",
+      "category": "sdk",
+      "bytes": 2617,
+      "sha256": "21727a24188f447fe8ddc671e39d8777fc7442ff36ab235e2a9dc56ded03e550"
+    },
+    {
+      "path": "hardware/README.md",
+      "category": "sdk",
+      "bytes": 171,
+      "sha256": "13bcd7eb3ccab20e7d758178e860a7b3599e4220d43aa070824567d88e3ba00a"
+    },
+    {
+      "path": "interfaces/README.md",
+      "category": "sdk",
+      "bytes": 1019,
+      "sha256": "b3ea1222277ac3f6b4b3a4465a00732552944fee0386a3119e269c21fedff99c"
+    },
+    {
+      "path": "interfaces/hmc-if-hmc48200t-rev-a-pre-silicon-v1.yaml",
+      "category": "sdk",
+      "bytes": 5151,
+      "sha256": "6ccf4af41205bc25be014e1befe96734b3e9c15a3a46e450bd51c1cfd63ef3e5"
+    },
+    {
+      "path": "interfaces/hmc-if-hmc48200t-rev-a-pre-silicon-v2.yaml",
+      "category": "sdk",
+      "bytes": 18099,
+      "sha256": "8716dcc480d80808b844374bd17e5c24d0e4d40389bc0f45d29abea3d5c4e943"
+    },
+    {
+      "path": "kits/README.md",
+      "category": "sdk",
+      "bytes": 490,
+      "sha256": "a43540f353cae8d9b186d6feeb7a1ca2fc6ffa7a8341bee002fbbe7c81193508"
+    },
+    {
+      "path": "manufacturing/README.md",
+      "category": "sdk",
+      "bytes": 228,
+      "sha256": "6cc78d51c396b8a385c1ab7e2f5c5df796073ba5d368592407bf77c5a4e4cd1a"
+    },
+    {
+      "path": "modules/README.md",
+      "category": "sdk",
+      "bytes": 522,
+      "sha256": "c867694573fdf340dd13a4e2df111cdbbbcddff7c755312b631d0d513d086856"
+    },
+    {
+      "path": "modules/control-boards/README.md",
+      "category": "sdk",
+      "bytes": 249,
+      "sha256": "167cbf21e807ebeb5a7a583c929fc8b19a35f5c961a5b7b15d7d9fb7a5dcd2ee"
+    },
+    {
+      "path": "modules/integrated-drives/README.md",
+      "category": "sdk",
+      "bytes": 998,
+      "sha256": "d922145bd5a17f0a1737479f7750adb9406ea913bb49834fd52dc0b148ca50c9"
+    },
+    {
+      "path": "modules/integrated-drives/hmc-drive-48v-40a-beta-rev-a/CHANGELOG.md",
+      "category": "sdk",
+      "bytes": 57,
+      "sha256": "7fd2ce140bca52f007177fc1a8a64100f100227ca06d0ad1182a47af7935b925"
+    },
+    {
+      "path": "modules/integrated-drives/hmc-drive-48v-40a-beta-rev-a/README.md",
+      "category": "sdk",
+      "bytes": 1702,
+      "sha256": "6a3bdcdce41bc7934b39d025ca383386fad39194b9432dcaf7c4ffc39f1d1181"
+    },
+    {
+      "path": "modules/integrated-drives/hmc-drive-48v-40a-beta-rev-a/firmware/README.md",
+      "category": "sdk",
+      "bytes": 279,
+      "sha256": "277bddf9c24448c9b0207eee618b2cb6715a60a1e4763e462a278868ef20c4fb"
+    },
+    {
+      "path": "modules/integrated-drives/hmc-drive-48v-40a-beta-rev-a/hardware/README.md",
+      "category": "sdk",
+      "bytes": 336,
+      "sha256": "1bafbe9e7d3b1eb0fb850e4da6c1525a48c79201931005b2179e8c54d1e4bded"
+    },
+    {
+      "path": "modules/integrated-drives/hmc-drive-48v-40a-beta-rev-a/manufacturing/README.md",
+      "category": "sdk",
+      "bytes": 267,
+      "sha256": "e35667074de03b40f18d8071b020b68795d6258cafb259efab7bc35b837ad035"
+    },
+    {
+      "path": "modules/integrated-drives/hmc-drive-48v-40a-beta-rev-a/module.yaml",
+      "category": "sdk",
+      "bytes": 3636,
+      "sha256": "8faf4ce668e41cf03abe0cbdd3529046444cc5b65c0eb1c4f225bfc16e436945"
+    },
+    {
+      "path": "modules/integrated-drives/hmc-drive-48v-40a-beta-rev-a/verification/README.md",
+      "category": "sdk",
+      "bytes": 354,
+      "sha256": "7301829839325a71331fd7e9814e3b8974e109a129b4b018e3fe6aee4cd154a0"
+    },
+    {
+      "path": "modules/integrated-drives/hmc-drive-hmc48200t-rev-a/CHANGELOG.md",
+      "category": "sdk",
+      "bytes": 525,
+      "sha256": "c9194f64a83030a880eec2a1ca2b58d73322cdee443c6866f78c497665c8eb6c"
+    },
+    {
+      "path": "modules/integrated-drives/hmc-drive-hmc48200t-rev-a/README.md",
+      "category": "sdk",
+      "bytes": 1953,
+      "sha256": "c86b98ddac5455b5159960a04873ecd4c49b2f2436e8a19c7090aee111353fc5"
+    },
+    {
+      "path": "modules/integrated-drives/hmc-drive-hmc48200t-rev-a/firmware/README.md",
+      "category": "sdk",
+      "bytes": 499,
+      "sha256": "3e679533cccc5e8104b9bb1b3f1153ccf3ed300753e34aa2d5863f16c34b903c"
+    },
+    {
+      "path": "modules/integrated-drives/hmc-drive-hmc48200t-rev-a/hardware/README.md",
+      "category": "sdk",
+      "bytes": 630,
+      "sha256": "ef62acf1f12b8e4675c37961a312db7ac2626861d75149ced49353f56860afe9"
+    },
+    {
+      "path": "modules/integrated-drives/hmc-drive-hmc48200t-rev-a/manufacturing/README.md",
+      "category": "sdk",
+      "bytes": 457,
+      "sha256": "c3673e47f74bd477288a0cbfa8e732be4c63d0dc3a39e5914e6f44d77bbb6963"
+    },
+    {
+      "path": "modules/integrated-drives/hmc-drive-hmc48200t-rev-a/module.yaml",
+      "category": "sdk",
+      "bytes": 2296,
+      "sha256": "febb408e685cfa84a985a7179ac686fe94f9c07a939f67fbac0048d8931de0f1"
+    },
+    {
+      "path": "modules/integrated-drives/hmc-drive-hmc48200t-rev-a/verification/README.md",
+      "category": "sdk",
+      "bytes": 893,
+      "sha256": "0da6e69efee1307641eb5bd8481a3923175e9cf1b6c9cbff061435890647f97e"
+    },
+    {
+      "path": "modules/peripherals/README.md",
+      "category": "sdk",
+      "bytes": 255,
+      "sha256": "d1180d6d287fb545ac61de051a660de96a2546f6220c7e830dec258d675bdd72"
+    },
+    {
+      "path": "modules/power-boards/README.md",
+      "category": "sdk",
+      "bytes": 262,
+      "sha256": "d2456fc776b825e8bac498b5386b95fafc8df872d00ae5214a10ad056676ca11"
+    },
+    {
+      "path": "standards/agent-workflow.md",
+      "category": "sdk",
+      "bytes": 724,
+      "sha256": "32c74b5e59146019706b1150e144c6e9bc27e7bd9ce07cc6efb2953bb622f78f"
+    },
+    {
+      "path": "standards/bom-policy.md",
+      "category": "sdk",
+      "bytes": 453,
+      "sha256": "99629b7b264e54fc1870464a3e40c5f3c2d3f1043c49e854c65923c407b45aa9"
+    },
+    {
+      "path": "standards/calibration.md",
+      "category": "sdk",
+      "bytes": 560,
+      "sha256": "49fca272f77e3daa5faa3aa8eaa4dac7ddbf7c3283de988290596b68395b391e"
+    },
+    {
+      "path": "standards/change-control.md",
+      "category": "sdk",
+      "bytes": 563,
+      "sha256": "bc91d4186e1af6a383677939c84d75f9d242b7c54f9e6c2f1a0e2fdab0e17883"
+    },
+    {
+      "path": "standards/ci-validation.md",
+      "category": "sdk",
+      "bytes": 625,
+      "sha256": "96711d2dfe48f93a0b28d93ebd953d07155bdd7cb83ee9ef203fe89aac9d638a"
+    },
+    {
+      "path": "standards/compatibility.md",
+      "category": "sdk",
+      "bytes": 1191,
+      "sha256": "db875971a528df522c46d20262250ed8bf22c59c57e6db932758d9dccda38982"
+    },
+    {
+      "path": "standards/connector-policy.md",
+      "category": "sdk",
+      "bytes": 571,
+      "sha256": "c70e25bb6de7c8328075c784e0f4ed59dbc5fc44c0194e8cb1d7b64f62054ed3"
+    },
+    {
+      "path": "standards/deprecation-eol.md",
+      "category": "sdk",
+      "bytes": 589,
+      "sha256": "0d4de499d6a4bdb92e7f435fe53b98612ebc6775c974f7898c0a2d60feea3ad9"
+    },
+    {
+      "path": "standards/design-review.md",
+      "category": "sdk",
+      "bytes": 536,
+      "sha256": "8a842220e855ac61750d9c623daf1bbe7a1f7519929303ca353d9057be8d7573"
+    },
+    {
+      "path": "standards/fault-handling.md",
+      "category": "sdk",
+      "bytes": 622,
+      "sha256": "079bfdb1b7cb3e86df1547671cb27903f1488247c26388ecdd496c8799b06f64"
+    },
+    {
+      "path": "standards/firmware-build-release.md",
+      "category": "sdk",
+      "bytes": 505,
+      "sha256": "697cd8b62c18c6b1d085275d0324d408a03dd9ccba4eddb9545155515d28e625"
+    },
+    {
+      "path": "standards/firmware-coding.md",
+      "category": "sdk",
+      "bytes": 590,
+      "sha256": "a81669a8390e8d86f30c816edbd8c6b062e735a109b0930e4527d10310303584"
+    },
+    {
+      "path": "standards/firmware-layering.md",
+      "category": "sdk",
+      "bytes": 1509,
+      "sha256": "6e1a5fad577c30acb218075bbe7af72433ae6fd345baad413f70dd968cca350a"
+    },
+    {
+      "path": "standards/git-workflow.md",
+      "category": "sdk",
+      "bytes": 1064,
+      "sha256": "8c46f9043a4613efca6c0a9313f28b14838fd38e1076f3c789d7b2c1b25aa08c"
+    },
+    {
+      "path": "standards/github-enterprise-governance.md",
+      "category": "sdk",
+      "bytes": 4091,
+      "sha256": "1668cca6360a4cceb6750358b0da0f8550eb011cbe267916899d09d4431260bc"
+    },
+    {
+      "path": "standards/hardware-design.md",
+      "category": "sdk",
+      "bytes": 844,
+      "sha256": "2deee5be45ab0a340af6d97e4bd3b0bcdaab2472b221677a185a164774d3b256"
+    },
+    {
+      "path": "standards/hardware-revision.md",
+      "category": "sdk",
+      "bytes": 1059,
+      "sha256": "f383debe1ebe2157a2eaab224a58c8233359f448ed8c0c453c42dc265717192c"
+    },
+    {
+      "path": "standards/interface-versioning.md",
+      "category": "sdk",
+      "bytes": 1124,
+      "sha256": "502e28395fcc65ed304ce7529bc8a6816c577f0b23e772ded845a714dd5a5263"
+    },
+    {
+      "path": "standards/manufacturing.md",
+      "category": "sdk",
+      "bytes": 485,
+      "sha256": "68a29220c34594619f2b273f6508dc5be592b25a6e2136747ab46b6c21edc19d"
+    },
+    {
+      "path": "standards/mechanical.md",
+      "category": "sdk",
+      "bytes": 545,
+      "sha256": "0fa00c86d7b7a39169684aa1a42a2228b516cf39e0bfcea2c78824310256f5af"
+    },
+    {
+      "path": "standards/module-lifecycle.md",
+      "category": "sdk",
+      "bytes": 978,
+      "sha256": "f99ff06abe5ee438ccb8de2be656e8fb6d0dbc68026d6c8ac5537734de9b8be1"
+    },
+    {
+      "path": "standards/naming.md",
+      "category": "sdk",
+      "bytes": 1833,
+      "sha256": "2f8bef3e4562e229ac0703a6337cfeb0230e3c5605149bc2ffb824eb714f94a9"
+    },
+    {
+      "path": "standards/overview.md",
+      "category": "sdk",
+      "bytes": 1290,
+      "sha256": "5c3e4e6b8c6828f51a3398c59f4e83df3d33a4c6b4b90d6d4b42a62adab35206"
+    },
+    {
+      "path": "standards/parameter-management.md",
+      "category": "sdk",
+      "bytes": 567,
+      "sha256": "5f8aebe37e27cdf26c61351559179c10119810a22bb61f984cb0f28487c76852"
+    },
+    {
+      "path": "standards/power-up-shutdown.md",
+      "category": "sdk",
+      "bytes": 677,
+      "sha256": "e48151e8c1da0e5e9f1a1896e2b85670d93c2b2496a0bd0a8e563934e40ed90d"
+    },
+    {
+      "path": "standards/pr-review.md",
+      "category": "sdk",
+      "bytes": 914,
+      "sha256": "f20ab7a93f5545e1223f88aa414b3c8ad1ac71cb02c9c56d3653c10e1bb9ce44"
+    },
+    {
+      "path": "standards/release.md",
+      "category": "sdk",
+      "bytes": 604,
+      "sha256": "16dfce2510866f041c55f7635a55f2b71010de988631344a4a130e7abe8bdd37"
+    },
+    {
+      "path": "standards/requirements.md",
+      "category": "sdk",
+      "bytes": 903,
+      "sha256": "835c5e65372d3ff31df666b457ab9cdfe0411c802e8ee5600b53f97ce34ff1b9"
+    },
+    {
+      "path": "standards/risk-analysis.md",
+      "category": "sdk",
+      "bytes": 497,
+      "sha256": "986bff601774a9e33397b260f4b2b9089a3f27c92ac1c8e6e2e3d23b7eecd265"
+    },
+    {
+      "path": "standards/safety.md",
+      "category": "sdk",
+      "bytes": 916,
+      "sha256": "8042d5f2158b862ba393541b1209a4e0f67e3ab9633f134c7805ed3c5df76db1"
+    },
+    {
+      "path": "standards/test-data.md",
+      "category": "sdk",
+      "bytes": 543,
+      "sha256": "85b20bc61098649da75fdb8b2abe670e057537bc73d303859b87a55b1bc047c9"
+    },
+    {
+      "path": "standards/thermal-design.md",
+      "category": "sdk",
+      "bytes": 506,
+      "sha256": "c1a1e141f1329bf1bfa80603f2a1b3c4c09caa7f7e39ab33f8f23d69aabd8be2"
+    },
+    {
+      "path": "standards/toolchain.md",
+      "category": "sdk",
+      "bytes": 469,
+      "sha256": "a09a26fe548b9c98194650f637954570089b130a0f070e9013079c3aedbf1178"
+    },
+    {
+      "path": "standards/traceability.md",
+      "category": "sdk",
+      "bytes": 458,
+      "sha256": "07e343b0500b616047df501badcfcbeedfb0ee5bf8556abecbebdb360b31fde0"
+    },
+    {
+      "path": "standards/verification-levels.md",
+      "category": "sdk",
+      "bytes": 536,
+      "sha256": "6780196f214280bcdc5c64dc9f8f36aa1c927285ac8be3e6c7edc1a75096836b"
+    },
+    {
+      "path": "standards/verification.md",
+      "category": "sdk",
+      "bytes": 709,
+      "sha256": "130ec0dbcf53b4461d3bee328531ee4a1660703a2199cbf1015ba3aaf082125b"
+    },
+    {
+      "path": "templates/adr.md",
+      "category": "sdk",
+      "bytes": 129,
+      "sha256": "7a6056f1c90a65cb85cd8ba91ed6e52af2b0593e5ce30dfa2ab739b81b93b32d"
+    },
+    {
+      "path": "templates/agent-handoff.md",
+      "category": "sdk",
+      "bytes": 108,
+      "sha256": "5658c3ae0b736e065676f5d36b736055781a6346fddc217db91121b9bbd9b990"
+    },
+    {
+      "path": "templates/agent-review.md",
+      "category": "sdk",
+      "bytes": 180,
+      "sha256": "7fcefb3c56b0e727d4ad8e9e0a69cbd7fcd71cc8fce52c4c736d879f89e1c2b8"
+    },
+    {
+      "path": "templates/agent-task.md",
+      "category": "sdk",
+      "bytes": 307,
+      "sha256": "b2f15269563518302f075591ad97abb65946f77edfa706d0af97caed59a23329"
+    },
+    {
+      "path": "templates/integrated-drive-kit.yaml",
+      "category": "sdk",
+      "bytes": 901,
+      "sha256": "f59f79b1b40e29c1d6f8a0fd436c567b322c7d1d0fee89a91052d76984e0c39a"
+    },
+    {
+      "path": "templates/integrated-drive-module.yaml",
+      "category": "sdk",
+      "bytes": 1219,
+      "sha256": "859aa09264f24308aff4cf5f8dcc53321ca1ad615aab0528fea5d210bf040dfd"
+    },
+    {
+      "path": "templates/interface.yaml",
+      "category": "sdk",
+      "bytes": 733,
+      "sha256": "7a63429f2f508eaad6335cfc706fdd0f26a22149ca17deb840b01bea79ea7a56"
+    },
+    {
+      "path": "templates/kit.yaml",
+      "category": "sdk",
+      "bytes": 795,
+      "sha256": "6ae23f592d6be231b4e741e818e4626e15626fd6d54b6bc0d80f94cb48c28f0e"
+    },
+    {
+      "path": "templates/module.yaml",
+      "category": "sdk",
+      "bytes": 684,
+      "sha256": "824ca48c49f3fd08366f63789237514cd769c1cdeaa5a2836bc9d354244a69d9"
+    },
+    {
+      "path": "templates/verification-checklist.md",
+      "category": "sdk",
+      "bytes": 799,
+      "sha256": "e9265ce612f43199f925656f24d9f5e89a3297df717251c0a8837d7eeae22de6"
+    },
+    {
+      "path": "tools/tests/test_validate_repo.py",
+      "category": "sdk",
+      "bytes": 1614,
+      "sha256": "171434d0a8090cbc2460eff0de5f4febf5319cf5e75915e0ddbce2ac3dddabcc"
+    },
+    {
+      "path": "tools/tests/test_verify_f28003x_pre_silicon_artifacts.py",
+      "category": "sdk",
+      "bytes": 3242,
+      "sha256": "39ac56b34c489b4a640337d098f0e836d7a795ece06e48776a684b44e1ce2a33"
+    },
+    {
+      "path": "tools/tests/test_verify_hmc48200t_design_exports.py",
+      "category": "sdk",
+      "bytes": 3251,
+      "sha256": "496cc46bad9a98963fb659a586dd0611bdbed1db11339972b1655907ef23d56a"
+    },
+    {
+      "path": "tools/tests/test_verify_pre_silicon_platform.py",
+      "category": "sdk",
+      "bytes": 15515,
+      "sha256": "e057ad6b1d2ff48e139a501a56a8168367cb09d5316091ec641241bb451bf510"
+    },
+    {
+      "path": "tools/validate_repo.py",
+      "category": "sdk",
+      "bytes": 6732,
+      "sha256": "eafbbcff0413072f0466c54ad3e0328580173a9615ac755a7e861ae2164d3fde"
+    },
+    {
+      "path": "tools/verify_f28003x_pre_silicon_artifacts.py",
+      "category": "sdk",
+      "bytes": 3524,
+      "sha256": "d7a8b2fd83645b4b001fc462d7ec52a4c4608abe0c34d32a60665b253e28f4c5"
+    },
+    {
+      "path": "tools/verify_hmc48200t_design_exports.py",
+      "category": "sdk",
+      "bytes": 13923,
+      "sha256": "94740f6ec0694bae22bd3ed4efdfaa5a7f9de6dbc4fb2f9be3eb8d0e3dec8d7b"
+    },
+    {
+      "path": "tools/verify_pre_silicon_platform.py",
+      "category": "sdk",
+      "bytes": 26064,
+      "sha256": "99eb603d8375ba1274d2778ebb25db554fc4b0d2bc2a2f57634bd008ff69df51"
+    },
+    {
+      "path": "verification/README.md",
+      "category": "sdk",
+      "bytes": 1376,
+      "sha256": "9aa08473d4e327064757d50603ce2030b8716d227796df358adade3bf7142086"
+    },
+    {
+      "path": "verification/hmc48200t-rev-a-evidence-blocking-2026-08-02.md",
+      "category": "sdk",
+      "bytes": 5896,
+      "sha256": "7394e24f367398f7c25a922e497505e65090f32d7701b6c510b68ac0dc55de60"
+    },
+    {
+      "path": "verification/hmc48200t-rev-a-first-board-test-plan.md",
+      "category": "sdk",
+      "bytes": 6991,
+      "sha256": "701023c81b9bb51627921d4c7ffd855d43ebb2972f67d928fe36937ce8d6f816"
+    },
+    {
+      "path": "verification/hmc48200t-rev-a-first-board-test-record-template.md",
+      "category": "sdk",
+      "bytes": 8492,
+      "sha256": "7ca60bcc54bc3e52403f5506e926874c30bdd9a1678ca80421bb25206b37f56e"
+    },
+    {
+      "path": "verification/hmc48200t-rev-a-low-voltage-jtag-preflight-2026-08-01.md",
+      "category": "sdk",
+      "bytes": 6555,
+      "sha256": "e933ace7f940b1ccafcd78527a31bdb710a64834a75d859a9aa4341b21ce4986"
+    },
+    {
+      "path": "verification/hmc48200t-rev-a-main-mcp-audit.md",
+      "category": "sdk",
+      "bytes": 4876,
+      "sha256": "341c86531b1bca6bc93a9e55e66553ef544c3e8b71eb39cc4c4c57141318a5ea"
+    },
+    {
+      "path": "verification/hmc48200t-rev-a-pre-silicon.md",
+      "category": "sdk",
+      "bytes": 14364,
+      "sha256": "357e49c3b802050bb20fec7fb7e5cf783fa4dba95dfee06feb503eaf9b186627"
+    },
+    {
+      "path": "ports/ccs-hmc48200t-alpha31/src_board/hmc48200t_comm_test.c",
+      "category": "ccs-authored-module",
+      "bytes": 7034,
+      "sha256": "9e7a947748e8699b025ec0a8c9a1916201a4fa8e7dbba315c4d67fbb68952e7e"
+    },
+    {
+      "path": "ports/ccs-hmc48200t-alpha31/src_board/hmc48200t_comm_test.h",
+      "category": "ccs-authored-module",
+      "bytes": 237,
+      "sha256": "40664dea05b6cf4eba1b09c601c4a838027806568590678abeb020b381184fb0"
+    },
+    {
+      "path": "ports/ccs-hmc48200t-alpha31/src_board/hmc48200t_config.c",
+      "category": "ccs-authored-module",
+      "bytes": 17786,
+      "sha256": "195d318a4a450717b9db2c302a017b5dffd500ee793d8da4183133b54df00dbe"
+    },
+    {
+      "path": "ports/ccs-hmc48200t-alpha31/src_board/hmc48200t_config.h",
+      "category": "ccs-authored-module",
+      "bytes": 3459,
+      "sha256": "077d1c45febd03748d10076c8e2630e15410c80804f0212db4401b4a872b13c2"
+    },
+    {
+      "path": "ports/ccs-hmc48200t-alpha31/src_board/hmc48200t_config_flash.c",
+      "category": "ccs-authored-module",
+      "bytes": 8724,
+      "sha256": "0557c18a7b28cee6f8c8ef3e54f5a488dcc2c33e211a6aae646150ceef04de62"
+    },
+    {
+      "path": "ports/ccs-hmc48200t-alpha31/src_board/hmc48200t_config_flash.h",
+      "category": "ccs-authored-module",
+      "bytes": 349,
+      "sha256": "d9ef6be53db3623aa878beccfebe25ecb7f7731c5bc175e0a255d427271c0458"
+    },
+    {
+      "path": "ports/ccs-hmc48200t-alpha31/src_board/hmc48200t_diag.c",
+      "category": "ccs-authored-module",
+      "bytes": 88675,
+      "sha256": "3663137b662a81d6e3eac49af717c81ed938e7b8e1d1e78785ecff8b1bea6b74"
+    },
+    {
+      "path": "ports/ccs-hmc48200t-alpha31/src_board/hmc48200t_diag.h",
+      "category": "ccs-authored-module",
+      "bytes": 124,
+      "sha256": "7638c47b4acdb758c31e7b44db9b502fe9ab8125b6815f8e32b5ee101f7a40fa"
+    },
+    {
+      "path": "ports/ccs-hmc48200t-alpha31/src_board/hmc48200t_hfi.c",
+      "category": "ccs-authored-module",
+      "bytes": 26603,
+      "sha256": "fb5cd1bd6fd626dff28cd08b1735cf742fc51b75797e92830b3ea01245579c19"
+    },
+    {
+      "path": "ports/ccs-hmc48200t-alpha31/src_board/hmc48200t_hfi.h",
+      "category": "ccs-authored-module",
+      "bytes": 3828,
+      "sha256": "11432d05c43f79244bc6b6b78fc27a560db3a276703df417b5385dd83697cc29"
+    },
+    {
+      "path": "ports/ccs-hmc48200t-alpha31/src_board/hmc48200t_ibus_snapshot.h",
+      "category": "ccs-authored-module",
+      "bytes": 1547,
+      "sha256": "025348634db4aa16f333bb8657d9d556b5aeaed9e97f44cfe0f6ccc490f2da32"
+    },
+    {
+      "path": "ports/ccs-hmc48200t-alpha31/src_board/hmc48200t_motor.c",
+      "category": "ccs-authored-module",
+      "bytes": 47633,
+      "sha256": "ea607202c0845d7511163a17cdd4ffdcaf1c59a91891124aa8834c6819406e7b"
+    },
+    {
+      "path": "ports/ccs-hmc48200t-alpha31/src_board/hmc48200t_motor.h",
+      "category": "ccs-authored-module",
+      "bytes": 7351,
+      "sha256": "61675145476d22246086a18d60f6c475624b55174ff425fc337914b8eb0b20e8"
+    },
+    {
+      "path": "ports/ccs-hmc48200t-alpha31/src_board/hmc48200t_motor_flash.c",
+      "category": "ccs-authored-module",
+      "bytes": 15652,
+      "sha256": "b6ddf31d4f12f220dd6aaf751b6ab1c48f8adedf878c88fe830a3386a42f8cd7"
+    },
+    {
+      "path": "ports/ccs-hmc48200t-alpha31/src_board/hmc48200t_motor_flash.h",
+      "category": "ccs-authored-module",
+      "bytes": 849,
+      "sha256": "cad15d320e0205eed0a30e4bc4532164a946c994b83639565a8e53aa95b4c316"
+    },
+    {
+      "path": "ports/ccs-hmc48200t-alpha31/src_board/hmc48200t_run.c",
+      "category": "ccs-authored-module",
+      "bytes": 67216,
+      "sha256": "cd8fb113f943022d5d453394514ce0b1301fa032e14a226c852602e42061780a"
+    },
+    {
+      "path": "ports/ccs-hmc48200t-alpha31/src_board/hmc48200t_run.h",
+      "category": "ccs-authored-module",
+      "bytes": 5858,
+      "sha256": "85ae37c527e3eb830306850b16bc3521f93483930b2f4a4fb0ca0ffcb79e3d96"
+    },
+    {
+      "path": "ports/ccs-hmc48200t-alpha31/src_board/hmc48200t_safety.c",
+      "category": "ccs-authored-module",
+      "bytes": 61719,
+      "sha256": "7111590aeb9355e49a3f9a61d7634d11662e22228fe57f6a40fb99f4b6b70c57"
+    },
+    {
+      "path": "ports/ccs-hmc48200t-alpha31/src_board/hmc48200t_safety.h",
+      "category": "ccs-authored-module",
+      "bytes": 7458,
+      "sha256": "f4b51d07faf63f05b2315afc091c8c73d4f12462483e30b6e68b3372c0da2b92"
+    },
+    {
+      "path": "ports/ccs-hmc48200t-alpha31/src_board/hmc48200t_version.h",
+      "category": "ccs-authored-module",
+      "bytes": 196,
+      "sha256": "17d45a0d6a47e9600bee8ed76e96be81ea873fb62b28f4377015c8584f8ed793"
+    },
+    {
+      "path": "ports/ccs-hmc48200t-alpha31/ALPHA31_IBUS_DIAGNOSTICS.md",
+      "category": "ccs-diagnostics-note",
+      "bytes": 5283,
+      "sha256": "8039d3a63fcbf66645ecd9b9cdefa447f908cfa2f0586f4f2dcd93a6b328af10"
+    }
+  ]
+}

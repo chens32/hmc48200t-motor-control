@@ -1,0 +1,54 @@
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.orig
+*.swp
+*.swo
+~$*
+
+# Firmware build output
+build/
+out/
+Debug/
+Release/
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.obj
+*.o
+
+# EDA temporary output
+*.lck
+*.lock
+*.autosave
+*-backups/
+*.kicad_prl
+*.SchDocPreview
+*.PrjPcbStructure
+History/
+Project\ Logs*/
+
+# Test and generated data
+.pytest_cache/
+__pycache__/
+*.py[cod]
+coverage/
+.coverage
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,40 @@
+id: hmc-if-power-v1
+type: control_to_power_board
+version: 1
+status: draft
+
+connector:
+  family: null
+  positions: null
+  keying: required
+
+signals:
+  - pin: 1
+    name: PWM_UH
+    direction: control_to_power
+    voltage: 3v3
+    type: digital
+    required: true
+  - pin: 2
+    name: PWM_UL
+    direction: control_to_power
+    voltage: 3v3
+    type: digital
+    required: true
+  - pin: 7
+    name: I_U
+    direction: power_to_control
+    type: analog
+    range_v: [0, 3.3]
+    required: true
+  - pin: 12
+    name: FAULT_N
+    direction: power_to_control
+    voltage: 3v3
+    type: digital
+    polarity: active_low
+    required: true
+
+safety_notes:
+  - Fault signal semantics must not change without a major interface version update.
+

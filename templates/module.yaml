@@ -1,0 +1,39 @@
+id: hmc-pwr-48v-20a-3ph
+type: power_board
+hardware_rev: A
+status: concept
+
+summary: "48 V three-phase inverter power board"
+
+electrical:
+  bus_voltage_v:
+    min: 12
+    nominal: 48
+    max: 60
+  phase_current_a:
+    continuous: 20
+    peak: 40
+  topology: three_phase_inverter
+  current_sense: three_shunt_low_side
+
+interfaces:
+  control_interface: hmc-if-power-v1
+  power_input: hmc-if-dc-bus-v1
+  encoder_interface: null
+
+protection:
+  over_current: hardware_trip
+  over_voltage: firmware_adc
+  over_temperature: ntc_adc
+  fault_output_polarity: active_low
+
+firmware:
+  compatible_profiles:
+    - foc_3shunt_v1
+
+verification:
+  status: unverified
+  evidence: []
+
+known_limits: []
+
