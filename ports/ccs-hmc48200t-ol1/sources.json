@@ -1,0 +1,136 @@
+{
+  "firmware": "0.1.0-rc.38.7-ol1",
+  "protocol_revision": 2,
+  "files": {
+    "angle35.h": {
+      "source": "ol1",
+      "input_sha256": "ff36376f1409f731d195c76c4d6db01758bd0d225700e69237697ec80a1c336b",
+      "lf_sha256": "ff36376f1409f731d195c76c4d6db01758bd0d225700e69237697ec80a1c336b"
+    },
+    "capture37.inc": {
+      "source": "ol1",
+      "input_sha256": "8f549da2e730814f1ab59ffcf85be6e7893de0de4e40e5146c1b4db55f94701a",
+      "lf_sha256": "8f549da2e730814f1ab59ffcf85be6e7893de0de4e40e5146c1b4db55f94701a"
+    },
+    "diag37.inc": {
+      "source": "ol1",
+      "input_sha256": "206b6687d49d0ca6c0c60b4605309428fb308fe7665daba82b032705516e0104",
+      "lf_sha256": "4b71b29d560fa0e2f6945cb517f7483eda5338394d423fe17c19966d3c15abdf"
+    },
+    "hmc48200t_comm_test.c": {
+      "source": "alpha31",
+      "input_sha256": "9e7a947748e8699b025ec0a8c9a1916201a4fa8e7dbba315c4d67fbb68952e7e",
+      "lf_sha256": "9e7a947748e8699b025ec0a8c9a1916201a4fa8e7dbba315c4d67fbb68952e7e"
+    },
+    "hmc48200t_comm_test.h": {
+      "source": "alpha31",
+      "input_sha256": "40664dea05b6cf4eba1b09c601c4a838027806568590678abeb020b381184fb0",
+      "lf_sha256": "40664dea05b6cf4eba1b09c601c4a838027806568590678abeb020b381184fb0"
+    },
+    "hmc48200t_config.c": {
+      "source": "ol1",
+      "input_sha256": "1ba5926393a4c2bfc5be2e961f55714d7c7df505ebca6c12758a7268e0bd1975",
+      "lf_sha256": "1ba5926393a4c2bfc5be2e961f55714d7c7df505ebca6c12758a7268e0bd1975"
+    },
+    "hmc48200t_config.h": {
+      "source": "alpha31",
+      "input_sha256": "077d1c45febd03748d10076c8e2630e15410c80804f0212db4401b4a872b13c2",
+      "lf_sha256": "077d1c45febd03748d10076c8e2630e15410c80804f0212db4401b4a872b13c2"
+    },
+    "hmc48200t_config_flash.c": {
+      "source": "alpha31",
+      "input_sha256": "0557c18a7b28cee6f8c8ef3e54f5a488dcc2c33e211a6aae646150ceef04de62",
+      "lf_sha256": "0557c18a7b28cee6f8c8ef3e54f5a488dcc2c33e211a6aae646150ceef04de62"
+    },
+    "hmc48200t_config_flash.h": {
+      "source": "alpha31",
+      "input_sha256": "d9ef6be53db3623aa878beccfebe25ecb7f7731c5bc175e0a255d427271c0458",
+      "lf_sha256": "d9ef6be53db3623aa878beccfebe25ecb7f7731c5bc175e0a255d427271c0458"
+    },
+    "hmc48200t_diag.c": {
+      "source": "ol1",
+      "input_sha256": "6a5743efab114b1b3308d9e8392162de8e3d43e307b40048f2df1173dc1254b3",
+      "lf_sha256": "6a5743efab114b1b3308d9e8392162de8e3d43e307b40048f2df1173dc1254b3"
+    },
+    "hmc48200t_diag.h": {
+      "source": "alpha31",
+      "input_sha256": "7638c47b4acdb758c31e7b44db9b502fe9ab8125b6815f8e32b5ee101f7a40fa",
+      "lf_sha256": "7638c47b4acdb758c31e7b44db9b502fe9ab8125b6815f8e32b5ee101f7a40fa"
+    },
+    "hmc48200t_hfi.c": {
+      "source": "alpha31",
+      "input_sha256": "fb5cd1bd6fd626dff28cd08b1735cf742fc51b75797e92830b3ea01245579c19",
+      "lf_sha256": "fb5cd1bd6fd626dff28cd08b1735cf742fc51b75797e92830b3ea01245579c19"
+    },
+    "hmc48200t_hfi.h": {
+      "source": "alpha31",
+      "input_sha256": "11432d05c43f79244bc6b6b78fc27a560db3a276703df417b5385dd83697cc29",
+      "lf_sha256": "11432d05c43f79244bc6b6b78fc27a560db3a276703df417b5385dd83697cc29"
+    },
+    "hmc48200t_ibus_snapshot.h": {
+      "source": "alpha31",
+      "input_sha256": "025348634db4aa16f333bb8657d9d556b5aeaed9e97f44cfe0f6ccc490f2da32",
+      "lf_sha256": "025348634db4aa16f333bb8657d9d556b5aeaed9e97f44cfe0f6ccc490f2da32"
+    },
+    "hmc48200t_motor.c": {
+      "source": "ol1",
+      "input_sha256": "5f753c9a5bb9bbd3bb22aa209a7c88fe0a919c3b04cfe222dd58d6f5a94fa9c1",
+      "lf_sha256": "5f753c9a5bb9bbd3bb22aa209a7c88fe0a919c3b04cfe222dd58d6f5a94fa9c1"
+    },
+    "hmc48200t_motor.h": {
+      "source": "alpha31",
+      "input_sha256": "61675145476d22246086a18d60f6c475624b55174ff425fc337914b8eb0b20e8",
+      "lf_sha256": "61675145476d22246086a18d60f6c475624b55174ff425fc337914b8eb0b20e8"
+    },
+    "hmc48200t_motor_flash.c": {
+      "source": "alpha31",
+      "input_sha256": "b6ddf31d4f12f220dd6aaf751b6ab1c48f8adedf878c88fe830a3386a42f8cd7",
+      "lf_sha256": "b6ddf31d4f12f220dd6aaf751b6ab1c48f8adedf878c88fe830a3386a42f8cd7"
+    },
+    "hmc48200t_motor_flash.h": {
+      "source": "alpha31",
+      "input_sha256": "cad15d320e0205eed0a30e4bc4532164a946c994b83639565a8e53aa95b4c316",
+      "lf_sha256": "cad15d320e0205eed0a30e4bc4532164a946c994b83639565a8e53aa95b4c316"
+    },
+    "hmc48200t_run.c": {
+      "source": "ol1",
+      "input_sha256": "6cb4c92ba341e2634e15a9f081673574387d55394be5c5f29857b4b531005bae",
+      "lf_sha256": "6cb4c92ba341e2634e15a9f081673574387d55394be5c5f29857b4b531005bae"
+    },
+    "hmc48200t_run.h": {
+      "source": "ol1",
+      "input_sha256": "dbcbd38866f3832682bc0455dc69d7a311c738d828e388f767bef1df13ebc3d5",
+      "lf_sha256": "dbcbd38866f3832682bc0455dc69d7a311c738d828e388f767bef1df13ebc3d5"
+    },
+    "hmc48200t_safety.c": {
+      "source": "ol1",
+      "input_sha256": "8dd114fc74d7b0f81ecedc66ba213beb098a4bbc54207c47a24e4f8c17787542",
+      "lf_sha256": "8dd114fc74d7b0f81ecedc66ba213beb098a4bbc54207c47a24e4f8c17787542"
+    },
+    "hmc48200t_safety.h": {
+      "source": "ol1",
+      "input_sha256": "9863079fea72f7dd4c0577788c6c300f2c567acb1d7e785bd852a27514165ef9",
+      "lf_sha256": "9863079fea72f7dd4c0577788c6c300f2c567acb1d7e785bd852a27514165ef9"
+    },
+    "hmc48200t_version.h": {
+      "source": "ol1",
+      "input_sha256": "9a122f5c843dc2a331b827e10198676b9c9e0a78b5e20dd6e639eef11835b1b6",
+      "lf_sha256": "9a122f5c843dc2a331b827e10198676b9c9e0a78b5e20dd6e639eef11835b1b6"
+    },
+    "sense38.h": {
+      "source": "ol1",
+      "input_sha256": "c7753189fdea0f00e5525dc4ec93c14dbca36d72f42c2a927038e069e587b404",
+      "lf_sha256": "c7753189fdea0f00e5525dc4ec93c14dbca36d72f42c2a927038e069e587b404"
+    },
+    "startup37.h": {
+      "source": "ol1",
+      "input_sha256": "73880eada13de51f95f308f780b4213428101d1f15939efdf10f8d65ae2e2ae8",
+      "lf_sha256": "73880eada13de51f95f308f780b4213428101d1f15939efdf10f8d65ae2e2ae8"
+    },
+    "trace37.h": {
+      "source": "ol1",
+      "input_sha256": "85fcbf5bc80cf338d2355bcacedf60e6da4cb73a75f2777a088a9b1f9e76beb8",
+      "lf_sha256": "85fcbf5bc80cf338d2355bcacedf60e6da4cb73a75f2777a088a9b1f9e76beb8"
+    }
+  }
+}
