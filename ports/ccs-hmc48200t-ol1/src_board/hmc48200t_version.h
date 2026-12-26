@@ -1,0 +1,7 @@
+#ifndef HMC48200T_VERSION_H
+#define HMC48200T_VERSION_H
+
+#define HMC48200T_FIRMWARE_VERSION       "0.1.0-rc.38.7-ol1"
+#define HMC48200T_CANONICAL_STORAGE      "flash"
+
+#endif  // HMC48200T_VERSION_H
